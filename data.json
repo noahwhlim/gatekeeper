@@ -1,0 +1,26 @@
+{
+  "users": {
+    
+  },
+  "roles": {
+    "admin": {
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_users"
+      ]
+    },
+    "user": {
+      "permissions": [
+        "read"
+      ]
+    },
+    "editor": {
+      "permissions": [
+        "read",
+        "write"
+      ]
+    }
+  }
+}
