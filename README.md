@@ -21,7 +21,7 @@ A lightweight Identity and Access Management (IAM) system built in Python, demon
 
 1. **Clone or download the project:**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/noahwhlim/gatekeeper.git
 cd simple_iam
 ```
 
